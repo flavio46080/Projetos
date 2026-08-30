@@ -1,0 +1,166 @@
+*,
+*::before,
+*::after {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(#3b82f6, #4a7dff);
+    font-family: sans-serif;
+}
+
+#container {
+    background-color: #f0f8ff;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.4s;
+    gap: 20px;
+    width: 90%;
+    max-width: 400px;
+}
+
+#container:hover {
+    transform: scale(1.04);
+}
+
+#pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #bdbdbd;
+    border-radius: 10px;
+    padding: 4px 12px;
+    margin: 3px;
+
+}
+
+#pesquisa input {
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+    width: 100%;
+
+}
+
+#pesquisa input:focus {
+    outline: none;
+}
+
+#pesquisa button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+#clima {
+    margin-top: 20px;
+    display: none;
+
+}
+
+#clima.ativado {
+    display: block;
+
+}
+
+#temperatura {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    background: linear-gradient(90deg, #5a7cdc, #606dde);
+    border-radius: 20px;
+    color: #fff;
+    padding: 20px;
+    margin: 18px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+#temperatura img {
+    filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.2))
+}
+
+#valorTemperatura {
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 55px;
+}
+
+#descTemperatura {
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+#clima #titulo {
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #372f3f;
+}
+
+#outrasInfos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#outrasInfos .info {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding: 4px 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    gap: 10px;
+}
+
+#outrasInfos .info h2 {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#outrasInfos .info i {
+    font-size: 20px;
+    width: 20%;
+    text-align: center;
+}
+
+#temperatura_max_icone {
+    color: #7f1d1d;
+}
+
+#temperatura_min_icone {
+    color: #0284c7;
+}
+
+#humidade_icone {
+    color: #0ea5e9;
+}
+
+#vento_icone {
+    color: #7c3aed;
+}
+
+#alerta {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+#alerta img {
+    width: 200px;
+    margin-top: 20px;
+
+}

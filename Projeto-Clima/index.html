@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.css"
+        integrity="sha512-tx5+1LWHez1QiaXlAyDwzdBTfDjX07GMapQoFTS74wkcPMsI3So0KYmFe6EHZjI8+eSG0ljBlAQc3PQ5BTaZtQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Previsão do tempo</title>
+</head>
+
+<body>
+    <div id="container">
+        <form id="pesquisa">
+
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="nome_cidade" id="nome_cidade" placeholder="Busque sua cidade!">
+            <button type="submit" id="pesquisar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+        <div id="clima">
+            <h1 id="titulo">
+                Indaiatuba - Br
+            </h1>
+            <div id="infos">
+                <div id="temperatura">
+                    <img id="temperatura_imagem" src="http://openweatherthermap.org/img/wn/@2x.png" alt="">
+
+                    <div>
+                        <p id="valorTemperatura">
+                            32 <sup>Cº</sup>
+                        </p>
+                        <p id="descTemperatura">
+                            Ensolarado
+                        </p>
+                    </div>
+                </div>
+                <div id="outrasInfos">
+                    <div class="info">
+                        <i id="temperatura_max_icone" class="fa-solid fa-temperature-high"></i>
+                        <div>
+                            <h2>temp.max</h2>
+                            <p id="temperatura_max">
+                                32 <sup>Cº</sup>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <i id="temperatura_min_icone" class="fa-solid fa-temperature-low"></i>
+                        <div>
+                            <h2>temp.min</h2>
+                            <p id="temperatura_min">
+                                12 <sup>Cº</sup>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <i id="humidade_icone" class="fa-solid fa-droplet"></i>
+                        <div>
+                            <h2>humidade</h2>
+                            <p id="humidade">
+                                50%
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <i id="vento_icone" class="fa-solid fa-wind"></i>
+                        <div>
+                            <h2>Vento</h2>
+                            <p id="vento">
+                                15km
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div id="alerta">
+
+        </div>
+    </div>
+    <script src="src/javascript/scrpit.js"></script>
+</body>
+
+</html>
